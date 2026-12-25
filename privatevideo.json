@@ -1,10 +1,10 @@
 {
-  "versionCode": 45,
-  "versionName": "1.44",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/dsawq-wqs/selfplayer-release/main/privatevideo_v1.44.apk",
+  "versionCode": 46,
+  "versionName": "1.45",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/dsawq-wqs/selfplayer-release/main/privatevideo_v1.45.apk",
   "apkUrlBackups": [
-    "https://cdn.jsdelivr.net/gh/dsawq-wqs/selfplayer-release@main/privatevideo_v1.44.apk",
-    "https://raw.githubusercontent.com/dsawq-wqs/selfplayer-release/main/privatevideo_v1.44.apk"
+    "https://cdn.jsdelivr.net/gh/dsawq-wqs/selfplayer-release@main/privatevideo_v1.45.apk",
+    "https://raw.githubusercontent.com/dsawq-wqs/selfplayer-release/main/privatevideo_v1.45.apk"
   ],
-  "notes": "修复播放页连续删除会删到别的文件：删除目标改为当前视频id并串行完成后再跳转，修正相邻视频计算竞态，新增防连点"
+  "notes": "新增导出到相册与导入后移除相册原片开关：本机导入可自动清理相册原片，需要时通过单条或批量导出放回相册"
 }
