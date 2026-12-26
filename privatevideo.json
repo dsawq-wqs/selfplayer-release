@@ -1,10 +1,10 @@
 {
-  "versionCode": 47,
-  "versionName": "1.46",
-  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/dsawq-wqs/selfplayer-release/main/privatevideo_v1.46.apk",
+  "versionCode": 48,
+  "versionName": "1.47",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/dsawq-wqs/selfplayer-release/main/privatevideo_v1.47.apk",
   "apkUrlBackups": [
-    "https://cdn.jsdelivr.net/gh/dsawq-wqs/selfplayer-release@main/privatevideo_v1.46.apk",
-    "https://raw.githubusercontent.com/dsawq-wqs/selfplayer-release/main/privatevideo_v1.46.apk"
+    "https://cdn.jsdelivr.net/gh/dsawq-wqs/selfplayer-release@main/privatevideo_v1.47.apk",
+    "https://raw.githubusercontent.com/dsawq-wqs/selfplayer-release/main/privatevideo_v1.47.apk"
   ],
-  "notes": "上传页顶部与底部同步显示实时上传速度，失败文件自动沉底便于集中重试"
+  "notes": "修复中文长名上传失败（文件名按UTF-8字节限长240）与网页失败原因显示URL编码乱码"
 }
